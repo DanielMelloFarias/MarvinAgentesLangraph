@@ -1,0 +1,3 @@
+[     966ms] [WARNING] document validation errors:  @ https://cdn.jsdelivr.net/npm/@scalar/api-reference:6
+[     966ms] [WARNING] [Object, Object, Object, Object] @ https://cdn.jsdelivr.net/npm/@scalar/api-reference:6
+[    1504ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:2024/favicon.ico:0

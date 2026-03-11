@@ -1,0 +1,7 @@
+{
+  "dependencies": ["requirements.txt"],
+  "graphs": {
+    "marvin": "./core/graph.py:marvin_studio"
+  },
+  "env": ".env"
+}

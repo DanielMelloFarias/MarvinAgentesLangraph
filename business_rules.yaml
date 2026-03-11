@@ -1,0 +1,26 @@
+# Regras de Negócio Mestres do Marvin AIOS
+
+regras_criticas:
+  - id: BR-001
+    nome: Auditoria Obrigatória
+    descricao: Todas as buscas no banco de dados devem ser auditadas.
+    impacto: skills/postgres_rag.py deve chamar log_search_query.
+
+  - id: BR-002
+    nome: Segurança de Dados (LGPD)
+    descricao: Nunca retorne CPFs ou senhas em texto puro nos resultados do RAG.
+    impacto: Filtros de limpeza na saída dos agentes.
+
+  - id: BR-003
+    nome: Padrão Gherkin
+    descricao: Todos os arquivos de teste BDD devem estar em Português.
+    impacto: Agente BDD.
+
+regras_arquitetura:
+  - id: ARQ-001
+    nome: Async First
+    descricao: Preferência por operações assíncronas em chamadas de rede externas.
+    
+  - id: ARQ-002
+    nome: Model Consistency
+    descricao: Use gemini-2.5-flash para tarefas rápidas e gemini-1.5-pro para raciocínio complexo.
